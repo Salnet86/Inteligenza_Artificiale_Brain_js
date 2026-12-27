@@ -114,3 +114,14 @@ Essendo applicazioni sviluppate interamente lato client (*client-side*), non è 
 4. Attendere il completamento dell'addestramento della rete neurale (indicato nella barra di stato in alto) per esplorare i grafici, testare le previsioni o esportare i report.
 
 *Documentazione redatta da **Salvatore Platania** — Tirocinio IFTS Post-Diploma in Tecniche di Progettazione Informatica 4.0.*
+
+
+## Note sul restauro e compatibilità (2018 → Oggi)
+
+Questo progetto è stato **restaurato** a partire da un lavoro sviluppato originariamente nel 2018. 
+Per renderlo nuovamente eseguibile sui browser moderni, sono stati necessari alcuni interventi di adeguamento tecnico rispetto alla versione dell'epoca:
+
+* **Aggiornamento di Brain.js**: Nel codice originale del 2018 il collegamento `<script src="https://unpkg.com"></script>` caricava la vecchia release `1.x` (non più supportata e oggi sostituita automaticamente dalla `2.x` su unpkg). La rete neurale (`brain.NeuralNetwork`) è stata verificata e adattata per girare stabilmente sull'attuale versione `2.x`.
+* **Restauro dei grafici (Plotly.js)**: La libreria grafica è stata aggiornata alla `2.27.0` per sostituire le vecchie API deprecate, integrando la visualizzazione unificata dei dati e il grafico dedicato all'analisi dei residui.
+* **Esportazione autonoma**: È stato introdotto il download diretto in locale (CSV e JSON) per mantenere il progetto 100% funzionante lato client senza dipendenze esterne.
+
