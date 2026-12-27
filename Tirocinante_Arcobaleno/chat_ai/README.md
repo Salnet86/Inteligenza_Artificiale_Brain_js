@@ -30,5 +30,13 @@ Esegue l'addestramento sul browser e salva i pesi in localStorage (cartesio_lstm
 
 Genera le risposte in locale tramite net.run(), con un messaggio di fallback quando la rete non ha una risposta utile.
 
+## Note sul restauro e compatibilità (2018 → Oggi)
+
+Questo progetto è stato ** restaurato** a partire da un lavoro sviluppato originariamente nel 2018. 
+Per renderlo nuovamente eseguibile sui browser moderni, sono stati necessari alcuni interventi di adeguamento tecnico rispetto alla versione dell'epoca:
+
+* **Aggiornamento di Brain.js**: Nel codice originale del 2018 il collegamento `<script src="https://unpkg.com"></script>` caricava la vecchia release `1.x` (non più supportata e oggi sostituita automaticamente dalla `2.x` su unpkg). La rete neurale (`brain.NeuralNetwork`) è stata verificata e adattata per girare stabilmente sull'attuale versione `2.x`.
+  
+
 
 
