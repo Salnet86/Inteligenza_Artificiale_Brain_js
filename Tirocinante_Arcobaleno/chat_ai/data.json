@@ -1,0 +1,24 @@
+{
+  "botName": "Cartesio AI",
+  "version": "1.4 (Build 2018)",
+  "config": {
+    "iterations": 350,
+    "errorThresh": 0.015,
+    "hiddenLayers": [24]
+  },
+  "trainingData": [
+    { "input": "ciao", "output": "Ciao! Sono Cartesio, il tuo assistente interno. Come posso aiutarti oggi?" },
+    { "input": "buongiorno", "output": "Buongiorno! Sistema Cartesio attivo. Chiedimi pure info su turni, ticket o procedure." },
+    { "input": "chi sei", "output": "Sono Cartesio, l'assistente AI interno progettato per supportare il team operativo." },
+    { "input": "come funzioni", "output": "Uso una rete neurale ricorrente LSTM su Brain.js addestrata sui protocolli aziendali." },
+    { "input": "password wifi", "output": "La rete Wi-Fi interna e Cartesio_Staff. La chiave cambia ogni lunedi in bacheca IT." },
+    { "input": "aprire ticket", "output": "Per aprire un ticket IT invia una mail a supporto@cartesio indicando il numero di postazione." },
+    { "input": "problema pc", "output": "Riavvia la macchina e verifica i cavi di rete. Se persiste, contatta l'interno 402." },
+    { "input": "orari ufficio", "output": "Gli uffici sono operativi dal lunedi al venerdi, dalle 08:30 alle 17:30." },
+    { "input": "ferie e permessi", "output": "Le richieste ferie vanno inserite sul portale HR almeno 5 giorni lavorativi prima." },
+    { "input": "badge smarrito", "output": "Segnala subito lo smarrimento del badge in portineria per il blocco e la ristampa." },
+    { "input": "stampante bloccata", "output": "Controlla il vassoio carta B e riavvia lo spooler. Codice tecnico stampante: ip." },
+    { "input": "grazie", "output": "Di nulla! Resto a disposizione per altre richieste interne." },
+    { "input": "arrivederci", "output": "A presto! Buon lavoro dal sistema Cartesio." }
+  ]
+}

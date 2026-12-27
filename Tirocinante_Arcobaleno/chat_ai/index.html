@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartesio AI — Assistenza Interna</title>
+  <link rel="stylesheet" href="style.css" />
+ <link rel="icon" href="data:,">
+  <script src="https://unpkg.com/brain.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar stile dashboard 2017/2018 -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-circle">C</div>
+        <div>
+          <h1>CARTESIO</h1>
+          <span class="subtitle">Internal AI Assistant</span>
+        </div>
+      </div>
+
+      <div class="status-panel">
+        <div class="status-row">
+          <span class="dot" id="status-dot"></span>
+          <span id="status-text">Caricamento dataset...</span>
+        </div>
+        <div class="metrics" id="train-metrics">Epoche: -- | Errore: --</div>
+      </div>
+
+      <div class="quick-prompts">
+        <p class="section-title">DOMANDE RAPIDE</p>
+        <button class="chip" data-msg="Chi sei?">Chi sei?</button>
+        <button class="chip" data-msg="Password wifi">Password Wi-Fi</button>
+        <button class="chip" data-msg="Aprire ticket">Aprire ticket IT</button>
+        <button class="chip" data-msg="Ferie e permessi">Ferie e permessi</button>
+        <button class="chip" data-msg="Orari ufficio">Orari ufficio</button>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="btn-clear" class="btn-secondary">Pulisci cronologia</button>
+        <p class="version" id="app-version">Cartesio Engine v1.4</p>
+      </div>
+    </aside>
+
+    <!-- Area Chat -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <div>
+          <h2>Sportello Assistenza Personale</h2>
+          <p>Rete Neurale Generativa Locale (Brain.js LSTM)</p>
+        </div>
+        <span class="badge-online">INTRANET</span>
+      </header>
+
+      <section class="chat-messages" id="chat-messages">
+        <div class="message bot">
+          <div class="avatar">C</div>
+          <div class="bubble">
+            Inizializzazione rete neurale in corso, attendi qualche secondo...
+            <span class="time">Sistema</span>
+          </div>
+        </div>
+      </section>
+
+      <form class="chat-input-area" id="chat-form">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Scrivi una richiesta a Cartesio..."
+          autocomplete="off"
+          disabled
+        />
+        <button type="submit" id="send-btn" disabled>Invia</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
