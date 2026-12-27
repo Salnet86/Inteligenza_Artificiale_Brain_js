@@ -2,9 +2,9 @@ Cartesio AI — Assistenza Personale Interna
 Progetto di tirocinio formativo sulle reti neurali sviluppato presso Cooperativa Arcobaleno, con interfaccia in stile web app anni 2017–2018 e motore locale basato su Brain.js (brain.recurrent.LSTM) e Plotly.js (nelle analisi/moduli correlati).
 
 Team di sviluppo (2017–2018)
-Platania — ITS Grassi
+Salvatore — ITIS Grassi (informatica)
 
-Marziella — Avogadro
+Marziella — Avogadro (informatica)
 
 Maurizio — Peano (Elettronica)
 
