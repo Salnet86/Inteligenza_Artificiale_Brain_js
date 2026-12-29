@@ -1,4 +1,5 @@
-Tirocinante presso arcobaleno IFTS Tecniche di applicazione informatiche iot supervisione reti Neurali anno 2017 e 2018 analisi dati JSON previsioni statistiche machine learing Autore Salvatore professione intelligenza artificiale 
+Tirocinante presso arcobaleno IFTS Tecniche di applicazione informatiche iot supervisione reti Neurali anno 2017 e 2018 analisi dati JSON previsioni statistiche  machine learning
+Autore Salvatore supervisione sulle piante 
 
 
 # Percettrone Multistrato (MLP) in JavaScript Puro per Statistiche Chimico-Fisiche
