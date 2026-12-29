@@ -1,0 +1,94 @@
+[
+{
+"anno": 2017,
+"unita_misura": {
+"temperatura": "°C",
+"umidita_aria": "%",
+"umidita_suolo": "%"
+},
+"rilevazioni": [
+{
+"id": 1,
+"timestamp": "2017-03-21T08:00:00Z",
+"pianta": "Basilico",
+"ambiente": "Serra",
+"temperatura": 19.5,
+"umidita_aria": 65,
+"umidita_suolo": 58
+},
+{
+"id": 2,
+"timestamp": "2017-06-15T14:00:00Z",
+"pianta": "Pomodoro",
+"ambiente": "Esterno",
+"temperatura": 28.4,
+"umidita_aria": 48,
+"umidita_suolo": 42
+},
+{
+"id": 3,
+"timestamp": "2017-09-10T10:30:00Z",
+"pianta": "Ficus Benjamina",
+"ambiente": "Interno",
+"temperatura": 22.1,
+"umidita_aria": 55,
+"umidita_suolo": 50
+},
+{
+"id": 4,
+"timestamp": "2017-12-05T18:00:00Z",
+"pianta": "Orchidea Phalaenopsis",
+"ambiente": "Interno",
+"temperatura": 20.0,
+"umidita_aria": 62,
+"umidita_suolo": 45
+}
+]
+},
+{
+"anno": 2018,
+"unita_misura": {
+"temperatura": "°C",
+"umidita_aria": "%",
+"umidita_suolo": "%"
+},
+"rilevazioni": [
+{
+"id": 5,
+"timestamp": "2018-03-21T08:00:00Z",
+"pianta": "Basilico",
+"ambiente": "Serra",
+"temperatura": 20.2,
+"umidita_aria": 63,
+"umidita_suolo": 56
+},
+{
+"id": 6,
+"timestamp": "2018-06-15T14:00:00Z",
+"pianta": "Pomodoro",
+"ambiente": "Esterno",
+"temperatura": 29.1,
+"umidita_aria": 46,
+"umidita_suolo": 39
+},
+{
+"id": 7,
+"timestamp": "2018-09-10T10:30:00Z",
+"pianta": "Ficus Benjamina",
+"ambiente": "Interno",
+"temperatura": 22.6,
+"umidita_aria": 54,
+"umidita_suolo": 49
+},
+{
+"id": 8,
+"timestamp": "2018-12-05T18:00:00Z",
+"pianta": "Orchidea Phalaenopsis",
+"ambiente": "Interno",
+"temperatura": 19.8,
+"umidita_aria": 64,
+"umidita_suolo": 46
+}
+]
+}
+]
