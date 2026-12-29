@@ -1,4 +1,4 @@
-Tirocinio IFTS Tecniche di applicazione informatiche iot supervisione reti Neurali anno 2017 e 2018 analisi dati JSON previsioni statistiche machine learing Autore Salvatore 
+Tirocinante Arconblu IFTS Tecniche di applicazione informatiche iot supervisione reti Neurali anno 2017 e 2018 analisi dati JSON previsioni statistiche machine learing Autore Salvatore 
 
 
 # Percettrone Multistrato (MLP) in JavaScript Puro per Statistiche Chimico-Fisiche
